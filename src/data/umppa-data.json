@@ -50,7 +50,7 @@
     "birthYearOlder": 2023
   },
   "GN251201": {
-    "imageUrl": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/9/22/21e5d0d2-d559-450a-a9b3-cae547c21ca0.jpg",
+    "imageUrl": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/12/10/a403b84f-7c0f-40eb-b669-87624d1aab09.png",
     "birthYearYounger": 2026,
     "birthYearOlder": 2020
   },
@@ -325,12 +325,12 @@
     "birthYearOlder": 2020
   },
   "MP230802": {
-    "imageUrl": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/12/5/38591cb2-5646-41d1-befb-1a40723dfc5d.jpg",
+    "imageUrl": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/12/10/29f1bb79-1db8-4340-81e5-6233888c0ac7.jpg",
     "birthYearYounger": 2025,
     "birthYearOlder": 2020
   },
   "MP251201": {
-    "imageUrl": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/1/22/aab1df4e-3976-48ad-a256-bf320e4c127b.jpg",
+    "imageUrl": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/12/10/a1053a3b-947b-4dd4-8376-63687691b2c1.jpg",
     "birthYearYounger": 2022,
     "birthYearOlder": 2017
   },
@@ -893,5 +893,10 @@
     "imageUrl": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/11/24/03ec79c6-4d34-4ccf-bc8f-024778a11c2f.jpg",
     "birthYearYounger": 2026,
     "birthYearOlder": 2020
+  },
+  "GS261202": {
+    "imageUrl": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/12/8/30999c17-0685-4c9d-89f7-93490435a171.jpg",
+    "birthYearYounger": 2026,
+    "birthYearOlder": 2022
   }
 }
